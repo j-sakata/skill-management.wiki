@@ -5,3 +5,4 @@
 
 ## Raspberry Pi環境構築
 * [Docker Engineインストール(Ubuntu版)](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
+* [ラズパイ(Raspbian)のIP固定とポートのルール設定](https://server.xn--minecrafter-k83ja61doa.com/introduction/ip-and-port/)
