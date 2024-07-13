@@ -10,3 +10,4 @@
 
 ## Raspberry PiにJenkins導入
 * [インストール手順](https://qiita.com/sbleru/items/24d0f16c990b445c2457)
+* [発生する不具合の対応](https://qiita.com/Higemal/items/c0b55fabe754565839f9)
